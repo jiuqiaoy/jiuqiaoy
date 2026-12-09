@@ -1,8 +1,10 @@
-# coindef
+# Jiuqiao Yu
 
-I work on **ML systems and LLM agents**: making models faster to serve, and making agents measurable.
+Currently at **Klaviyo**. Previously studied at **NYU** and **UC Berkeley**.
 
-**Research interests:** LLM inference and serving · speculative decoding · GPU kernels · agent evaluation and benchmarking · distributed systems
+I work on **LLM agents and ML systems**: the harnesses agents run in, how they can improve themselves, and making models faster to serve.
+
+**Research interests:** agent harnesses · recursive self-improvement (RSI) · LLM inference and serving · speculative decoding · GPU kernels · agent evaluation
 
 ### Selected projects
 
