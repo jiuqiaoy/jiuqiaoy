@@ -1,6 +1,8 @@
 # Jiuqiao Yu
 
-AI Engineer at **Klaviyo**, working on the customer agent. Previously studied at **NYU** and **UC Berkeley**.
+AI Engineer at **Klaviyo**, working on the customer agent.
+
+**Education:** UC Berkeley · NYU
 
 I work on **LLM agents and ML systems**: the harnesses agents run in, how they can improve themselves, and making models faster to serve.
 
